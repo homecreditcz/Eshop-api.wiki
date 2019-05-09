@@ -8,3 +8,13 @@
   - **Tuto příručku**
   - **Návod a vzorová data** pro testovací volání služby *Create application*
 
+
+[Testovací prostředí](https://github.com/homecreditcz/oneclick-api/wiki/Testovac%C3%AD-prost%C5%99ed%C3%AD)
+
+[Produkční prostředí](https://github.com/homecreditcz/oneclick-api/wiki/Produk%C4%8Dn%C3%AD-prost%C5%99ed%C3%AD)
+
+[Zabezpečení zpětné komunikace partnerskému e shopu](https://github.com/homecreditcz/oneclick-api/wiki/Zabezpe%C4%8Den%C3%AD-zp%C4%9Btn%C3%A9-komunikace-partnersk%C3%A9mu-e-shopu)
+
+[Kalkulačka splátek – varianta javascriptový widget](https://github.com/homecreditcz/oneclick-api/wiki/Kalkula%C4%8Dka-spl%C3%A1tek-%E2%80%93-varianta-javascriptov%C3%BD-widget)
+
+[Vzorové dotazy (requesty)](https://github.com/homecreditcz/oneclick-api/wiki/Vzorov%C3%A9-dotazy-(requesty))
