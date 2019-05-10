@@ -49,7 +49,7 @@ o   Úplné vzorové requesty, které lze právě pomocí aplikace Postman vyzko
 
 o   Podkladová data pro vzorové requesty lze společně s jednoduchým návodem nalézt také na [https://github.com/homecreditcz v podobě archivu Create_*application.zip*](https://github.com/homecreditcz v podobě archivu Create_application.zip)
 
-o   POZOR: Pro testovací účely používejte vždy financovanou částku nákupu větší než 1000,- (100000 v minor units) na CZ, a větší než 40 (4000 v minor units) na SK
+> POZOR: Pro testovací účely používejte vždy financovanou částku nákupu větší než 1000,- (100000 v minor units) na CZ, a větší než 40 (4000 v minor units) na SK
 
 ## Práce se žádostí (Application) v integračním/testovacím režimu
 
