@@ -30,7 +30,7 @@ která zjistí potřebné údaje a zavolá dodanou funkci `showHcCalc(productSet
 
 - fixDownPayment – vypnutí podpory volitelné akontace
 
-- dataCalculatorBaseUrl – pevně daná URL dodaná HC, např.: `https://eshop.example.com/`
+- dataCalculatorBaseUrl – pevně daná URL dodaná HC, např.: `https://apicz-test.homecredit.net/verdun-train/public/v1/calculator/`
 
 - apiKey – API klíč, konstanta dodaná HC (pro testy **calculator_test_key**)
 
