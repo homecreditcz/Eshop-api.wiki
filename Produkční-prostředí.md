@@ -1,5 +1,12 @@
 # Produkční prostředí
 
+## GDPR
+Pro splnění podmínek GDPR při využívání našeho rozhraní je nezbytné, aby se na vašich stránkách objevila následující textace:
+
+**Informace o předání údajů společnosti Home Credit a.s. pro potřeby posouzení žádosti o platební metody Home Credit**
+Berete na vědomí, že Vaše osobní údaje v rozsahu jméno, příjmení, adresa, e-mail, telefon, budou předány společnosti Home Credit a.s., Nové sady 996/25, 602 00 Brno, IČO 26978636, e-mail: info@homecredit.cz, zapsané v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl B, vložka 4401 (dále jen 'HC') za účelem předvyplnění formuláře žádosti o poskytnutí služby.
+
+
 ## Prerekvizity
 
 Pro provolávání rozhraní na produkčním prostředí jsou potřeba přístupové údaje (*username + password*), které se liší od těch pro přístup na testovací prostředí. Získat je můžete stejnou cestou jako ty pro přístup na testovací rozhraní (viz výše).
