@@ -1,11 +1,13 @@
 # Produkční prostředí
 
 ## GDPR
-Pro splnění podmínek GDPR při využívání našeho rozhraní je nezbytné, aby se na vašich stránkách objevila následující textace:
+Pro splnění podmínek GDPR při využívání našeho rozhraní je nezbytné, aby se na vašich stránkách v procesu nákupního košíku objevil následující text:
 
-**Informace o předání údajů společnosti Home Credit a.s. pro potřeby posouzení žádosti o platební metody Home Credit**
+> **Informace o předání údajů společnosti Home Credit a.s. pro potřeby posouzení žádosti o platební metody Home Credit**
 
-Berete na vědomí, že Vaše osobní údaje v rozsahu jméno, příjmení, adresa, e-mail, telefon, budou předány společnosti Home Credit a.s., Nové sady 996/25, 602 00 Brno, IČO 26978636, e-mail: info@homecredit.cz, zapsané v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl B, vložka 4401 (dále jen 'HC') za účelem předvyplnění formuláře žádosti o poskytnutí služby.
+Tento text musí být dále rozkliknutelný/rozrolovatelný do podrobnější textace:
+
+> Berete na vědomí, že Vaše osobní údaje v rozsahu jméno, příjmení, adresa, e-mail, telefon, budou předány společnosti Home Credit a.s., Nové sady 996/25, 602 00 Brno, IČO 26978636, e-mail: info@homecredit.cz, zapsané v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl B, vložka 4401 (dále jen 'HC') za účelem předvyplnění formuláře žádosti o poskytnutí služby.
 
 
 ## Prerekvizity
