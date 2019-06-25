@@ -30,7 +30,7 @@ Na produkci existují 3 hlavní způsoby, jak implementovat kalkulačku splátek
 
 2. Částečně vlastní řešení, kdy vlastní backend e-shopu využívá javascriptový widget od Home Creditu, který obstarává frontendovou část, výpočet vhodných nabídek a na základě výsledku připravuje podklady backendu e-shopu pro provolání endpointu na vytvoření žádosti o úvěr (viz TD) – snazší vývoj
 
-3. Home Creditem vystavená externí kalkulačka splátek – kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek a zpět, jde o řešení bez vývoje --> vzorová URI k přesměrování může vypadat např. **https://kalkulacka.homecredit.cz?productSetCode=COCHCONL&price=100000&downPayment=5000&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=true**, kde jednotlivé parametry znamenají:
+3. Home Creditem vystavená externí kalkulačka splátek – kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek a zpět, jde o řešení bez vývoje --> vzorová URI k přesměrování může vypadat např. **https://kalkulacka.homecredit.cz?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**, kde jednotlivé parametry znamenají:
 
    - productSetCode* – kód produktové sady, kterou máte obchodně domluvenou s Home Creditem
 
