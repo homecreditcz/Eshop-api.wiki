@@ -42,124 +42,103 @@ Headers: Content-Type: application/json,  Charset: utf-8 a Authorization: bearer
 ```javascript
 Body: {
   "customer": {
-		"firstName": "Honza",
-		"lastName": "Šetřivý",
-    "email": "jan.setrivy@homecredit.cz",
-    "phone": "+420795587720",
+    "firstName": "Tom",
+    "lastName": "Best",
+    "email": "jan.urban@homecredit.cz",
+    "phone": "+420795787720",
     "addresses": [
-    	{
-     		"country": "CZ",
-				"city": "Brno",
-				"streetAddress": "Holandská",
-				"streetNumber": "10",
-				"zip": "60500",
-				"addressType": "PERMANENT"
-			}
-		],
-		"tin": "12333321",
-		"vatin": "CZ8402154456",
-		"extraData": {
-			"transactionsNumber": 10,
-			"cashlessTransactionsNumber": 5,
-			"transactionsSum": {
-				"amount": 2400000,
-				"currency": "CZK"
-			},
-			"cashlessTransactionsSum": {
-				"amount": 2400000,
-				"currency": "CZK"
-			},
-			"latestTransactionDate": "2017-05-22",
-			"earliestTransactionDate": "2017-05-10",
-			"pageTotalTime": 250,
-			"pageReviewsTime": 100,
-			"cartItemsRemoved": 2,
-			"itemsViewed": 10
-		},
-		"ipAddress": "212.15.122.6",
-		"userAgent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:51.0) Gecko/20100101 Firefox/51.0",
-		"cookie": "_ga=GA1.2.1487328853; __zlcmid=fdgjkhn0SQiqdo",
-		"fingerprintComponents": [
-			{"key": "screen_width", "value": 320},
-			{"key": "screen_height", "value": 240},
-			{"key": "locale", "value": "cs"},
-			{"key": "screen_color_depth", "value": "33"},
-			{"key": "window_width", "value": "240"},
-			{"key": "window_height", "value": "120"},
-			{"key": "count_errors", "value": "0"},
-			{"key": "timezone", "value": "1"},
-			{"key": "timestamp", "value": "2017-01-01 12:12:12"}
-		]
+                      {
+                        "country": "CZ",
+                        "city": "Brno",
+                        "streetAddress": "Holandská",
+                        "streetNumber": "10",
+                        "zip": "60500",
+                        "addressType": "PERMANENT"
+                      }
+                   ],
+                    "tin": "12333321",
+        "vatin": "CZ8402154456"
   },
   "order": {
-		"number": "9786661967",
-    "variableSymbols": [
-			"989495949"
-		],
-		"totalPrice": {
-			"amount": 2400000,
+    "number": "578234700523",
+  "variableSymbols": [
+                "989595949"
+            ],
+
+    
+    "totalPrice": {
+      "amount": 5200000,
       "currency": "CZK"
-     },
-     "totalVat": [
-       {
-         "amount": 360000,
-         "currency": "CZK",
-         "vatRate": 15
-       }
-     ],
-     "addresses": [
-       {
-         "country": "CZ",
-         "city": "Brno",
-         "streetAddress": "Holandská",
-         "streetNumber": "22",
-         "zip": "60500",
-         "addressType": "BILLING"
-       }
-     ],
-     "items": [
-       {
-         "code": "97878",
-         "ean": "9999545",
-         "name": "iPhone 6s 32GB SpaceGray",
-         "quantity": 2,
-         "unitPrice": {
-           "amount": 1200000,
-           "currency": "CZK"
-         },
-         "unitVat": {
-           "amount": 180000,
-           "currency": "CZK",
-           "vatRate": 15
-         },
-         "totalPrice": {
-           "amount": 2400000,
-           "currency": "CZK"
-         },
-         "totalVat": {
-           "amount": 360000,
-           "currency": "CZK",
-           "vatRate": 15
-         },
-         "productUrl": "https://www.example.com?itemId=10"
-       }
-     ]
+    },
+    "totalVat": [
+      {
+        "amount": 210000,
+        "currency": "CZK",
+        "vatRate": 21
+      }
+    ],
+    "addresses": [
+      {
+        "country": "CZ",
+        "city": "Brno",
+        "streetAddress": "Holandská",
+        "streetNumber": "22",
+        "zip": "60500",
+        "addressType": "DELIVERY"
+      }
+    ],
+    
+   
+    "items": [
+      {
+                "code": "97878",
+                "ean": "9999545",
+        "name": "iPhone 6s 32GB SpaceGray",
+        "quantity": 1,
+        "unitPrice": {
+          "amount": 999500,
+          "currency": "CZK"
+        },
+        "unitVat": {
+          "amount": 210000,
+          "currency": "CZK",
+          "vatRate": 21
+        },
+        "totalPrice": {
+          "amount": 999500,
+          "currency": "CZK"
+        },
+        "totalVat": {
+          "amount": 210000,
+          "currency": "CZK",
+          "vatRate": 21
+        },
+        "productUrl": "https://www.example.com?itemId=10"
+       
+
+      }
+    ]
   },
   "type": "INSTALLMENT",
   "settingsInstallment": {
-    "preferredMonths": 24,
-    "preferredDownPayment": {
-      "amount": 500000,
+    "preferredMonths": 10,
+     "preferredInstallment": {
+      "amount": 0,
       "currency": "CZK"
     },
-    "productCode": "COCONL24",
-    "productSetCode": "COCHCONL"
+    "preferredDownPayment": {
+      "amount": 0,
+      "currency": "CZK"
+    },
+    "productCode": "",
+    "productSetCode": "MIXHCONL"
   },
   "sentDate": "2017-01-10",
+  "agreementPersonalDataProcessing": true,
   "merchantUrls": {
     "approvedRedirect": "http://localhost9",
     "rejectedRedirect": "http://localhost",
-    "notificationEndpoint": "http://tadynotifikovat.cz"
+    "notificationEndpoint": "http://uzjepekne.cz"
   }
 }
 ```
@@ -188,38 +167,7 @@ Body: {
       }                   
     ],                    
     "tin": "12333321",        
-    "vatin": "SK8402154456",        
-    "extraData": {                
-      "transactionsNumber": 10,            
-      "cashlessTransactionsNumber": 5,            
-      "transactionsSum": {                
-        "amount": 240000,                
-        "currency": "EUR"              
-      },            
-      "cashlessTransactionsSum": {                
-        "amount": 240000,                
-        "currency": "EUR"              
-      },            
-      "latestTransactionDate": "2017-05-22",            
-      "earliestTransactionDate": "2017-05-10",            
-      "pageTotalTime": 250,            
-      "pageReviewsTime": 100,            
-      "cartItemsRemoved": 2,            
-      "itemsViewed": 10            
-    },            
-    "ipAddress": "212.15.122.6",            
-    "userAgent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:51.0) Gecko/20100101 Firefox/51.0",            
-    "cookie": "_ga=GA1.2.1487328853; __zlcmid=fdgjkhn0SQiqdo",            "fingerprintComponents": [              
-      {"key": "screen_width", "value": 320},              
-      {"key": "screen_height", "value": 240},              
-      {"key": "locale", "value": "cs"},              
-      {"key": "screen_color_depth", "value": "33"},              
-      {"key": "window_width", "value": "240"},              
-      {"key": "window_height", "value": "120"},              
-      {"key": "count_errors", "value": "0"},              
-      {"key": "timezone", "value": "1"},              
-      {"key": "timestamp", "value": "2017-01-01 12:12:12"}            
-    ]  
+    "vatin": "SK8402154456"
   },  
 	"order": {    
     "number": "9786661967",  
