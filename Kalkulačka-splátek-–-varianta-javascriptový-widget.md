@@ -43,7 +43,7 @@ function showCalc() {
   var price = document.getElementById('my-product-price').value;        
   var downPayment = 0;         
   var fixDownPayment = true;        
-  var dataCalculatorBaseUrl = 'http://eshop.example.com/';        
+  var dataCalculatorBaseUrl = 'https://apicz-test.homecredit.net/verdun-train/public/v1/calculator/';        
   var apiKey = 'sample-key'; // example        
   showHcCalc(productSetCode, price, downPayment, fixDownPayment, dataCalculatorBaseUrl, apiKey, processCalcResult);  
 }
