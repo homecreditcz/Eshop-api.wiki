@@ -1,6 +1,6 @@
 # Testovací prostředí
 
-Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém je možné si zkoušet implementaci volání jednotlivých endpointů. Případné problémy s těmito prostředími je potřeba řešit skrz [integrace_eshop@homecredit.cz](applewebdata://mailto:integrace_eshop@homecredit.cz), nebo jiným speciálně dohodnutým kanálem.
+Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém je možné si zkoušet implementaci volání jednotlivých endpointů. Případné problémy s těmito prostředími je potřeba řešit skrz [integrace_eshop@homecredit.cz](mailto:integrace_eshop@homecredit.cz), nebo jiným speciálně dohodnutým kanálem.
 
 ## Prerekvizity
 
@@ -47,7 +47,7 @@ o   Ještě před samotnou implementací lze chování rozhraní poměrně jedno
 
 o   Úplné vzorové requesty, které lze právě pomocí aplikace Postman vyzkoušet, naleznete na konci tohoto dokumentu (případně v TD – u těch je ale potřeba použít relevantní data)
 
-o   Podkladová data pro vzorové requesty lze společně s jednoduchým návodem nalézt také na [https://github.com/homecreditcz v podobě archivu Create_*application.zip*](https://github.com/homecreditcz v podobě archivu Create_application.zip)
+o   Podkladová data pro vzorové requesty lze společně s jednoduchým návodem nalézt také na https://github.com/homecreditcz/oneclick-api v podobě archivu [*Create_application.zip*](https://github.com/homecreditcz/oneclick-api/blob/master/Create_application.zip)
 
 > POZOR: Pro testovací účely používejte vždy financovanou částku nákupu větší než 1000,- (100000 v minor units) na CZ, a větší než 40 (4000 v minor units) na SK
 
@@ -61,5 +61,7 @@ Při testování v integrační fázi, pokud chcete ověřit celý proces
 
 je potřeba uměle nasimulovat klientovo chování ve front-endové aplikaci Home Creditu (MyLoan). K těmto účelům slouží speciální resource *Change application state*, jehož popis naleznete v technické dokumentaci https://csoneclicknew.docs.apiary.io/#reference/testing-&-integration. Tento resource funguje pouze na testovacích/integračních prostředích specifikovaných v tomto dokumentu (či technické dokumentaci).
 
+### Testovací průchod "schváleno" 
+Na testovacím prostředí (viz výše) existuje speciální účet pro schválení. Funkce účtu se aktivuje vyplněním položky příjmení=“Trener“ při vytváření žádosti pomocí resource *Create Application* (v requestu volání *POST https://apicz-test.homecredit.net/verdun-train/financing/v1/applications* musí být *customer.lastName = Trener*). Následně, ať už budete měnit stav objednávky pomocí speciálního resource *Change state* nebo budete žádost vyplňovat „ručně“, bude tato žádost vždy schválena. Pro podpis smlouvy budete nakonec potřebovat OTP, které je pro testovací účely *12345*.
 
 
