@@ -1,5 +1,3 @@
-# Procesní flow nákupu
-
 Níže najdete popis procesního flow nákupu v bodech:
 
 1. **Kalkulačka v detailu produktu ve vašem e-shopu** (skrz API, javascriptový widget, standalone pro Tipaře). Když si klient „Vybere splátky“, tak jej přesměrujete do košíku s vybraným zbožím a přednastavíte mu platební metodu *na splátky*. Klientem preferovanou variantu **si uložíte** (*neplatí pro standalone variantu kalkulačky*) a po dokončení objednávky v košíku vložíte do *createApplication* v atributu *settingsInstallments*. Tím se klientem preferovaná varianta propíše k nám, díky čemuž již klienta nebudeme nutit, aby si znovu vybíral splátkový produkt v našem prostředí 
