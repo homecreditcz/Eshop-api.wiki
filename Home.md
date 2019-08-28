@@ -10,6 +10,9 @@
 
 
 ## Rozcestník
+[Technická dokumentace API](https://csoneclicknew.docs.apiary.io/)
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
 [Procesní flow](https://github.com/homecreditcz/oneclick-api/wiki/Procesn%C3%AD-flow)
 
