@@ -9,9 +9,16 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
 ## Prostředí
 
-- Testovací prostředí je dostupné na https://apicz-test.homecredit.net/verdun-train/ (SK: https://apisk-test.homecredit.net/verdun-train/)o   Vzorový GET request by tak mohl být směrován např. na  [https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner*](https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner) (SK: *https://apisk-test.homecredit.net/verdun-train/authentication/v1/partner*)
+- Testovací prostředí je dostupné na:
+  * CZ: https://apicz-test.homecredit.net/verdun-train/ 
+  * SK: https://apisk-test.homecredit.net/verdun-train/
+- Vzorový GET request by tak mohl být směrován např. na:
+  * CZ: https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner
+  * SK: https://apisk-test.homecredit.net/verdun-train/authentication/v1/partner
 
-- Zda je testovací prostředí funkční (a není na něm např. technická odstávka) lze zjistit pomocí health check endpointu [https://apicz-test.homecredit.net/verdun-train/financing/v1/health](https://api.homecredit.cz/financing/v1/health) (SK: [https://apicz-test.homecredit.net/verdun-train/financing/v1/health](https://api.homecredit.cz/financing/v1/health)) (viz TD)
+- Zda je testovací prostředí funkční (a není na něm např. technická odstávka) lze zjistit pomocí health check endpointu (viz [TD](https://csoneclicknew.docs.apiary.io/#reference/health-check/api-health-check/api-health-chceck))
+  * CZ: https://apicz-test.homecredit.net/verdun-train/financing/v1/healt
+  * SK: https://apicz-test.homecredit.net/verdun-train/financing/v1/health
 
 - Dostupné varianty entity konzumenta API na testovacím prostředí:
 
@@ -33,8 +40,11 @@ Pro testovací účely jsou k dispozici následující varianty kalkulačky spl�
 
    Testovací hodnoty jsou popsány v kapitole [„Kalkulačka splátek – varianta javascriptový widget“](applewebdata://#_Kalkulačka_splátek_–)
 
-3. Lze využít i Home Creditem vystavenou externí kalkulačku splátek ==> Testovací URI je např. [**https://hci-prod-myloan-train-cz-web-calculator.azurewebsites.net/kalkulace?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**](https://hci-prod-myloan-train-cz-web-calculator.azurewebsites.net/kalkulace?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false) (SK: **https://hci-prod-myloan-sk-web-calculator.azurewebsites.net/kalkulace?productSetCode=COCHCONL&price=100000&downPayment=5000&apiKey=calculator_test_key&fixDownPayment=false**), kde jednotlivé parametry znamenají:·       
+3. Lze využít i Home Creditem vystavenou externí kalkulačku splátek ==> Testovací URI je např.
+* CZ: **https://kalkulacka.train.hciapp.net/?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**
+* SK: **https://hci-prod-myloan-sk-web-calculator.azurewebsites.net/kalkulace?productSetCode=COCHCONL&price=100000&downPayment=5000&apiKey=calculator_test_key&fixDownPayment=false**
 
+kde jednotlivé parametry znamenají:
    - *productSetCode* – kód produktové sady, kterou máte obchodně domluvenou s Home Creditem·       
    - *price* – financovaná částka nákupu (tedy finální cena po odečtení případné akontace placené zákazníkem přímo) v haléřích/centech·       
    - *downPayment* – akontace v haléřích/centech·       
