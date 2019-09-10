@@ -42,7 +42,7 @@ Pro testovací účely jsou k dispozici následující varianty kalkulačky spl�
 
 3. Lze využít i Home Creditem vystavenou externí kalkulačku splátek ==> Testovací URI je např.
 * CZ: **https://kalkulacka.train.hciapp.net/?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**
-* SK: **https://hci-prod-myloan-sk-web-calculator.azurewebsites.net/kalkulace?productSetCode=COCHCONL&price=100000&downPayment=5000&apiKey=calculator_test_key&fixDownPayment=false**
+* SK: není k dispozici
 
 kde jednotlivé parametry znamenají:
    - *productSetCode* – kód produktové sady, kterou máte obchodně domluvenou s Home Creditem·       
