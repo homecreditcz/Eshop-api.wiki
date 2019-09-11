@@ -13,9 +13,9 @@ Testovací scénáře:
 > na Train prostředí neodcházejí emaily ani SMS
 
 * Chcete-li simulovat různé stavy smluv, použijte funkci [*changeState* z technické dokumentace](https://csoneclicknewfuture.docs.apiary.io/#reference/testing-&-integration/change-application-state-integration-usage-only/change-application-state-integration-usage), popis najdete v levém sloupci pod **_Testing & Integration_**. Využívá se pro kontrolu fungování notifikací
-* Průchod flow zákazníka při zamítnutí v MyLoan (HC front-end): 
+* A) Průchod flow zákazníka **při zamítnutí** v MyLoan (HC front-end): 
   * Stačí vybrat *Exponovaná osoba - Ano* => smlouva bude vždy zamítnuta
-* Průchod flow zákazníka při schválení v MyLoan (HC front-end) s návratem zpět na Eshop:
+* B) Průchod flow zákazníka **při schválení** v MyLoan (HC front-end) s návratem zpět na e-shop:
   * Do příjmení je nutné dát "*Trener*"
   * Po přesměrování do MyLoan (HC front-end) zadejte rodné číslo ve správném formátu, např. *451112 345*
   * Po schválení podepište smlouvu pomocí OTP "*12345*"
