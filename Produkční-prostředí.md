@@ -35,7 +35,7 @@ Na produkci existují 3 hlavní způsoby, jak implementovat kalkulačku splátek
 
 3. Home Creditem vystavená externí kalkulačka splátek – kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek a zpět, jde o řešení bez vývoje --> vzorová URI k přesměrování může vypadat např.
  - CZ: **https://kalkulacka.homecredit.cz?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
- - SK (od 23.9.2019): **https://hcsk-prod-hc-calc-standalone.azurewebsites.net?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
+ - SK (od 23.9.2019): **https://kalkulacka.homecredit.sk?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
 
 kde jednotlivé parametry znamenají:
 
