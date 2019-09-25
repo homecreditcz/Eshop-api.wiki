@@ -18,4 +18,4 @@ Testovací scénáře:
 * B) Průchod flow zákazníka **při schválení** v MyLoan (HC front-end) s návratem zpět na e-shop:
   * Do příjmení je nutné dát "*Trener*"
   * Po přesměrování do MyLoan (HC front-end) zadejte rodné číslo ve správném formátu, např. *451112 345*
-  * Po schválení podepište smlouvu pomocí OTP "*12345*"
+  * Po schválení podepište smlouvu pomocí OTP "*123456*"
