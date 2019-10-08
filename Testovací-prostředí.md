@@ -20,15 +20,23 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
   * CZ: https://apicz-test.homecredit.net/verdun-train/financing/v1/health
   * SK: https://apicz-test.homecredit.net/verdun-train/financing/v1/health
 
-- Dostupné varianty entity konzumenta API na testovacím prostředí:
+### Dostupné varianty entity konzumenta API na testovacím prostředí:
 
-  Prodej **bez akontace** (ID prodejny 024242)
+ A) Prodej **bez akontace** (ID prodejny **024242**)
 
   > ***username: 024242tech, password: 024242tech***
 
-  Prodej **s akontací** (ID prodejny 024243)
+  > ***apiKey*** pro kalkulačku splátek ve variantě javascriptový widget 
+  > - CZ: ***calculator_test_key***
+  > - SK: ***calculator_test_key_sk***
+
+ B) Prodej **s akontací** (ID prodejny **024243**)
 
   > ***username: 024243tech, password: 024243tech***
+
+  > ***apiKey*** pro kalkulačku splátek ve variantě javascriptový widget 
+  > - CZ: ***calculator_test_key***
+  > - SK: ***calculator_test_key_sk***
 
   > tajný klíč pro hashování zpětné komunikace na e-shop:
   > - CZ: ***..dw2{&q!.30***
