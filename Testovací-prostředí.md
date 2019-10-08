@@ -28,7 +28,11 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   Prodej **s akontací** (ID prodejny 024243)
 
-  > **username: 024243tech, password: 024243tech**
+  > ***username: 024243tech, password: 024243tech***
+
+  > tajný klíč pro hashování zpětné komunikace na e-shop:
+  > - CZ: ***..dw2{&q!.30***
+  > - SK: ***wq%?ch.q%5...***
 
 ## Kalkulačka splátek
 
