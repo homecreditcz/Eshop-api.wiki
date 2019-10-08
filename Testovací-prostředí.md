@@ -26,7 +26,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   > ***username: 024242tech, password: 024242tech***
 
-  > ***apiKey*** pro kalkulačku splátek ve variantě javascriptový widget 
+  > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/oneclick-api/wiki/Kalkula%C4%8Dka-spl%C3%A1tek-%E2%80%93-varianta-javascriptov%C3%BD-widget "Kalkulačka splátek - varianta javascriptový widget")
   > - CZ: ***calculator_test_key***
   > - SK: ***calculator_test_key_sk***
 
@@ -34,11 +34,11 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   > ***username: 024243tech, password: 024243tech***
 
-  > ***apiKey*** pro kalkulačku splátek ve variantě javascriptový widget 
+  > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/oneclick-api/wiki/Kalkula%C4%8Dka-spl%C3%A1tek-%E2%80%93-varianta-javascriptov%C3%BD-widget "Kalkulačka splátek - varianta javascriptový widget") 
   > - CZ: ***calculator_test_key***
   > - SK: ***calculator_test_key_sk***
 
-  > tajný klíč pro hashování zpětné komunikace na e-shop:
+  > tajný klíč pro hashování [zpětné komunikace na e-shop](https://github.com/homecreditcz/oneclick-api/wiki/Zabezpe%C4%8Den%C3%AD-zp%C4%9Btn%C3%A9-komunikace-partnersk%C3%A9mu-e%E2%80%90shopu "Zabezpečení zpětné komunikace na e-shop"):
   > - CZ: ***..dw2{&q!.30***
   > - SK: ***wq%?ch.q%5...***
 
