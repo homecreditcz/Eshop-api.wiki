@@ -22,38 +22,47 @@ které vyvolá pro dané zboží kalkulačku. HTML element bude mít nastaveno z
 
 která zjistí potřebné údaje a zavolá dodanou funkci `showHcCalc(productSetCode, price, downPayment, fixDownPayment, dataCalculatorBaseUrl, apiKey, processCalcResult);`
 
-- productSetCode - konstanta dodaná HC (pro testy **COCHCONL**)
+- `productSetCode` - konstanta dodaná HC 
+  - pro testovací účely:
+    - CZ: ***COCHCONL***
+    - SK: ***COCHCONL***
 
-- price - cena daného zboží (košíku)
+- `price` - cena daného zboží (košíku)
 
-- downPayment - hodnota akontace; může být 0
+- `downPayment` - hodnota akontace; může být 0
 
-- fixDownPayment – vypnutí podpory volitelné akontace
+- `fixDownPayment` – vypnutí podpory volitelné akontace
 
-- dataCalculatorBaseUrl – pevně daná URL dodaná HC
-  - pro testovací účely to je: `https://apicz-test.homecredit.net/verdun-train/public/v1/calculator/` (CZ), či `https://apisk-test.homecredit.net/verdun-train/public/v1/calculator/` (SK)
-  - na produkčním prostředí to je: `https://api.homecredit.cz/public/v1/calculator/` (CZ)  
+- `dataCalculatorBaseUrl` – pevně daná URL dodaná HC
+  - pro testovací účely: 
+    - CZ: `https://apicz-test.homecredit.net/verdun-train/public/v1/calculator/`
+    - SK: `https://apisk-test.homecredit.net/verdun-train/public/v1/calculator/`
+  - na produkčním prostředí: 
+    - CZ: `https://api.homecredit.cz/public/v1/calculator/`
 
-- apiKey – API klíč, konstanta dodaná HC (pro testy **calculator_test_key**)
+- `apiKey` – API klíč, konstanta dodaná HC
+  - pro testovací účely:
+    - CZ: ***calculator_test_key***
+    - SK: ***calculator_test_key_sk***
 
-- processCalcResult - JS funkce, která se zavolá, když si zákazník zvolí některou z nabízených možností splácení.
+- `processCalcResult` - JS funkce, která se zavolá, když si zákazník zvolí některou z nabízených možností splácení.
 
 ```javascript
 // helper function example  
 function showCalc() {        
-  var productSetCode = 'CO123'; // example        
+  var productSetCode = 'COCHCONL'; 
   var price = document.getElementById('my-product-price').value;        
   var downPayment = 0;         
   var fixDownPayment = true;        
   var dataCalculatorBaseUrl = 'https://apicz-test.homecredit.net/verdun-train/public/v1/calculator/';        
-  var apiKey = 'sample-key'; // example        
+  var apiKey = 'calculator_test_key';
   showHcCalc(productSetCode, price, downPayment, fixDownPayment, dataCalculatorBaseUrl, apiKey, processCalcResult);  
 }
 ```
 
 ### 3. Naimplementovat funkci `processCalcResult(calcResult)`,
 
-která zpracuje výsledky z kalkulačky. Typicky uloží údaje pro pozdější použití a přesune zákazníka do Košíku. Příklad objektu calcResult, který je funkci předán jako parametr:
+která zpracuje výsledky z kalkulačky. Typicky uloží údaje pro pozdější použití a přesune zákazníka do Košíku. Příklad objektu `calcResult`, který je funkci předán jako parametr:
 
 ```javascript
 function processCalcResult(calcResult) {  
