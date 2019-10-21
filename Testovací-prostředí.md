@@ -56,14 +56,14 @@ Výhodou tohoto řešení je např. možnost tvorby uživatelského rozhraní ka
 ### 2. Částečné řešení partnera s využitím javascriptovéhéo widgetu
 Zlatou střední cestou je řešení, kdy vlastní backend e-shopu využívá javascriptový widget od Home Creditu, který obstarává frontendovou část, výpočet vhodných nabídek a na základě výsledku připravuje podklady backendu e-shopu pro provolání endpointu na vytvoření žádosti o úvěr.
    * Javascriptový widget pro řešení kalkulačky splátek je k dispozici [zde](https://github.com/homecreditcz/widget-calculator)
-   * Testovací hodnoty jsou popsány v kapitole [Kalkulačka splátek – varianta javascriptový widget](https://github.com/homecreditcz/oneclick-api/wiki/Kalkula%C4%8Dka-spl%C3%A1tek-%E2%80%93-varianta-javascriptov%C3%BD-widget "Kalkulačka splátek – varianta javascriptový widget")
+   * Testovací hodnoty jsou popsány v [návodu na instalaci widgetu](https://github.com/homecreditcz/widget-calculator/blob/master/install.md "Instalace javascriptového widgetu - kalkulačky splátek")
 
 ### 3. Home Creditem vystavená externí kalkulačka splátek
 Nejjednodušší cestou, kdy, kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek skrz jednoduchý link, není potřeba žádný vývoj
 
 Vzorová URI k přesměrování může vypadat např.
  - CZ: **https://kalkulacka.train.hciapp.net?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
- - SK: ** https://hcsk-train-hc-calc-standalone.azurewebsites.net?productSetCode=COCHCONL&price=100000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
+ - SK: **https://hcsk-train-hc-calc-standalone.azurewebsites.net?productSetCode=COCHCONL&price=100000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
 
    kde jednotlivé parametry znamenají:
 
