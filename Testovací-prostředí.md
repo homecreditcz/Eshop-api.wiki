@@ -69,7 +69,7 @@ o   Ještě před samotnou implementací lze chování rozhraní poměrně jedno
 
 o   Úplné vzorové requesty, které lze právě pomocí aplikace Postman vyzkoušet, naleznete na konci tohoto dokumentu (případně v TD – u těch je ale potřeba použít relevantní data)
 
-o   Podkladová data pro vzorové requesty lze společně s jednoduchým návodem nalézt také na https://github.com/homecreditcz/oneclick-api v podobě archivu [*Create_application.zip*](https://github.com/homecreditcz/oneclick-api/blob/master/Create_application.zip)
+o   Podkladová data pro vzorové requesty lze společně s jednoduchým návodem nalézt také [zde](https://github.com/homecreditcz/oneclick-api/tree/master/create-application-test "Create application - vzorové requesty")
 
 > POZOR: Pro testovací účely používejte vždy financovanou částku nákupu větší než 1000,- (100000 v minor units) na CZ, a větší než 40 (4000 v minor units) na SK
 
