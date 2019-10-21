@@ -26,7 +26,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   > ***username: 024242tech, password: 024242tech***
 
-  > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/oneclick-api/wiki/Kalkula%C4%8Dka-spl%C3%A1tek-%E2%80%93-varianta-javascriptov%C3%BD-widget "Kalkulačka splátek - varianta javascriptový widget")
+  > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/widget-calculator "Kalkulačka splátek - varianta javascriptový widget")
   > - CZ: ***calculator_test_key***
   > - SK: ***calculator_test_key_sk***
 
@@ -34,7 +34,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   > ***username: 024243tech, password: 024243tech***
 
-  > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/oneclick-api/wiki/Kalkula%C4%8Dka-spl%C3%A1tek-%E2%80%93-varianta-javascriptov%C3%BD-widget "Kalkulačka splátek - varianta javascriptový widget") 
+  > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/widget-calculator "Kalkulačka splátek - varianta javascriptový widget") 
   > - CZ: ***calculator_test_key***
   > - SK: ***calculator_test_key_sk***
 
@@ -82,7 +82,7 @@ Vzorová URI k přesměrování může vypadat např.
 
 o   Ještě před samotnou implementací lze chování rozhraní poměrně jednoduše zkoušet pomocí aplikace [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop), která se instaluje ve formě plug-inu do prohlížeče Chrome
 
-o   Úplné vzorové requesty, které lze právě pomocí aplikace Postman vyzkoušet, naleznete na konci tohoto dokumentu (případně v TD – u těch je ale potřeba použít relevantní data)
+o   Úplné vzorové requesty, které lze právě pomocí aplikace Postman vyzkoušet, naleznete na konci tohoto dokumentu (případně v [TD](https://csoneclicknewfuture.docs.apiary.io) – u těch je ale potřeba použít relevantní data)
 
 o   Podkladová data pro vzorové requesty lze společně s jednoduchým návodem nalézt také [zde](https://github.com/homecreditcz/oneclick-api/tree/master/create-application-test "Create application - vzorové requesty")
 
