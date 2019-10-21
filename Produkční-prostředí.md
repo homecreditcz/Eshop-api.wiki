@@ -29,30 +29,33 @@ o   Zda je produkční prostředí funkční (a není na něm např. technická 
 
 Na produkci existují 3 hlavní způsoby, jak implementovat kalkulačku splátek:
 
-1. Zcela vlastní řešení postavené na kalkulačních endpointech (viz TD) – vývojově nejnáročnější
+### 1. Vlastní řešení partnera 
+Vývojově nejnáročnější variantou je zcela vlastní řešení partnera postavené na kalkulačních endpointech ([viz TD](https://csoneclicknewfuture.docs.apiary.io/#reference/installments-calculator-resources/cancel-application)). 
+Výhodou tohoto řešení je např. možnost tvorby uživatelského rozhraní kalkulačky zcela dle představ a UX požadavků partnera.
 
-2. Částečně vlastní řešení, kdy vlastní backend e-shopu využívá javascriptový widget od Home Creditu, který obstarává frontendovou část, výpočet vhodných nabídek a na základě výsledku připravuje podklady backendu e-shopu pro provolání endpointu na vytvoření žádosti o úvěr (viz TD) – snazší vývoj
+### 2. Částečné řešení partnera s využitím javascriptovéhéo widgetu
+Zlatou střední cestou je řešení, kdy vlastní backend e-shopu využívá javascriptový widget od Home Creditu, který obstarává frontendovou část, výpočet vhodných nabídek a na základě výsledku připravuje podklady backendu e-shopu pro provolání endpointu na vytvoření žádosti o úvěr.
+   * Javascriptový widget pro řešení kalkulačky splátek je k dispozici [zde](https://github.com/homecreditcz/widget-calculator)
 
-3. Home Creditem vystavená externí kalkulačka splátek – kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek a zpět, jde o řešení bez vývoje --> vzorová URI k přesměrování může vypadat např.
+### 3. Home Creditem vystavená externí kalkulačka splátek
+Nejjednodušší cestou, kdy, kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek skrz jednoduchý link, není potřeba žádný vývoj
+
+Vzorová URI k přesměrování může vypadat např.
  - CZ: **https://kalkulacka.homecredit.cz?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
  - SK: **https://kalkulacka.homecredit.sk?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
 
-kde jednotlivé parametry znamenají:
+   kde jednotlivé parametry znamenají:
 
-   - productSetCode* – kód produktové sady, kterou máte obchodně domluvenou s Home Creditem
+   - `productSetCode` – kód produktové sady, kterou máte obchodně domluvenou s Home Creditem
 
-   - *price* – financovaná částka nákupu (tedy finální cena po odečtení případné akontace placené zákazníkem přímo) v haléřích/centech
+   - `price` – financovaná částka nákupu (tedy finální cena po odečtení případné akontace placené zákazníkem přímo) v haléřích/centech
 
-   - *downPayment* – akontace v haléřích/centech
+   - `downPayment` – akontace v haléřích/centech
 
-   - *apiKey - přidělený API klíč*
+   - `apiKey` - přidělený API klíč
 
-   - *fixDownPayment* – pokud je *true*, podpora akontace v kalkulačce je vypnutá (vždy nulová), pokud *false*, akontace je podporována
+   - `fixDownPayment` – pokud je `true`, podpora akontace v kalkulačce je vypnutá (vždy nulová), pokud `false`, akontace je podporována
 
 
-
-Javascriptový widget pro řešení kalkulačky splátek číslo 2. je k dispozici na adrese https://github.com/homecreditcz/widget-calculator
-
- 
-
-*Případné chyby z produkčního prostředí, prosím, hlásit skrz* [helpdesk@homecredit.cz](
+---
+***Případné chyby z produkčního prostředí, prosím, hlaste skrz helpdesk@homecredit.cz***
