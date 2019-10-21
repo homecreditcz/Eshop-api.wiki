@@ -1,15 +1,18 @@
 # Vzorové dotazy (requesty)
 
-Následuje příklad provolání endpointu pro získání *access tokenu*, díky kterému pak lze provést následné provolání enpointu pro vytvoření žádosti o financování nákupu.
+Následuje příklad provolání endpointu pro získání *access tokenu*, díky kterému pak lze provést následné provolání endpointu pro vytvoření žádosti o financování nákupu.
 
 ## Authentication
 
 ### Request POST 
 
-https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner (SK: https://apisk-test.homecredit.net/verdun-train/authentication/v1/partner)
+* CZ
+  * https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner 
+* SK
+  * https://apisk-test.homecredit.net/verdun-train/authentication/v1/partner
 
 ```http
-Headers: Content-Type: application/json a Charset: utf-8
+Header: Content-Type:application/json; charset=UTF-8
 
 ```
 
@@ -24,24 +27,29 @@ Body: { "username": "testovaciusername",  "password": "test" }
 ```javascript
 {
   "expiresIn": 7200,
-  "accessToken": "25167daf5c0d489f8b50ab685004ad5f", //použije se pro authorizaci v dalším request
-	"tokenType": "bearer"
+  "accessToken": "25167daf5c0d489f8b50ab685004ad5f", // použije se pro authorizaci v dalším requestu
+  "tokenType": "bearer"
 }
 ```
 
-## Applications
+## Create application
 
-https://apicz-test.homecredit.net/verdun-train/financing/v1/applications (SK: https://apisk-test.homecredit.net/verdun-train/financing/v1/applications)
+* CZ
+  * https://apicz-test.homecredit.net/verdun-train/financing/v1/applications 
+* SK
+  * https://apisk-test.homecredit.net/verdun-train/financing/v1/applications
 
 ### Request POST
 
 ```http
-Headers: Content-Type: application/json,  Charset: utf-8 a Authorization: bearer 25167daf5c0d489f8b50ab685004ad5f 
+Header: 
+  Content-Type:application/json; charset=UTF-8 
+  Authorization: bearer 25167daf5c0d489f8b50ab685004ad5f 
 ```
 
 ```javascript
 Body: {
-  "customer": {
+    "customer": {
     "firstName": "Tom",
     "lastName": "Best",
     "email": "jan.urban@homecredit.cz",
@@ -146,12 +154,14 @@ Body: {
 #### SK varianta dotazu
 
 ```http
-Headers: Content-Type: application/json,  Charset: utf-8 a Authorization: bearer 25167daf5c0d489f8b50ab685004ad5f 
+Header: 
+  Content-Type:application/json; charset=UTF-8 
+  Authorization: bearer 25167daf5c0d489f8b50ab685004ad5f 
 ```
 
 ```javascript
 Body: { 
-  "customer": {    
+    "customer": {    
     "firstName": "Honza",    
     "lastName": "Bohaty",    
     "email": "jan.bohaty@homecredit.sk",    
@@ -243,7 +253,7 @@ Body: {
 
 
 
-Na konci Response se nachází atribut s údajem o bráně, na kterou je potřeba klienta obratem přesměrovat, ta může vypadat:
+Na konci response se nachází atribut s údajem o bráně, na kterou je potřeba klienta obratem přesměrovat, ta může vypadat:
 
 ```javascript
 { 
@@ -253,4 +263,4 @@ Na konci Response se nachází atribut s údajem o bráně, na kterou je potřeb
 }
 ```
 
-Po přesměrování se klient dostane na první okno naší aplikace, ve které dokončí kroky nezbytné pro schválení nákupu/ úvěru.
+Po přesměrování se klient dostane na první okno HC aplikace MyLoan, ve které dokončí kroky nezbytné pro schválení nákupu/ úvěru.
