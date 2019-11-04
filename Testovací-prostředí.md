@@ -28,7 +28,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/widget-calculator "Kalkulačka splátek - varianta javascriptový widget")
   > - CZ: ***calculator_test_key***
-  > - SK: ***calculator_test_key_sk***
+  > - SK: ***calculator_test_key***
 
  B) Prodej **s akontací** (ID prodejny **024243**)
 
@@ -36,7 +36,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/widget-calculator "Kalkulačka splátek - varianta javascriptový widget") 
   > - CZ: ***calculator_test_key***
-  > - SK: ***calculator_test_key_sk***
+  > - SK: ***calculator_test_key***
 
   > tajný klíč pro hashování [zpětné komunikace na e-shop](https://github.com/homecreditcz/oneclick-api/wiki/Zabezpe%C4%8Den%C3%AD-zp%C4%9Btn%C3%A9-komunikace-partnersk%C3%A9mu-e%E2%80%90shopu "Zabezpečení zpětné komunikace na e-shop"):
   > - CZ: ***..dw2{&q!.30***
@@ -62,8 +62,8 @@ Zlatou střední cestou je řešení, kdy vlastní backend e-shopu využívá ja
 Nejjednodušší cestou, kdy, kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek skrz jednoduchý link, není potřeba žádný vývoj
 
 Vzorová URI k přesměrování může vypadat např.
- - CZ: **https://kalkulacka.train.hciapp.net?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
- - SK: **https://hcsk-train-hc-calc-standalone.azurewebsites.net?productSetCode=COCHCONL&price=100000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
+ - CZ: **https://kalkulacka.train.hciapp.net/?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**
+ - SK: **https://kalkulacka-sk.train.hciapp.net/?productSetCode=COCHCONL&price=200000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**
 
    kde jednotlivé parametry znamenají:
 
