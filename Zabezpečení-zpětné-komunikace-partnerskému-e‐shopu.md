@@ -16,7 +16,7 @@ Obsah notifikací zasílaných partnerskému e-shopu je chráněn proti změně 
 - podepsaná žádost číslo: `018884`
 - tajný klíč: `n#z?9:;a%&(\*er2`  
 - řetězec pro zahashování bude následující: `018884:PROCESSING_SIGNED`
-- výsledný kontrolní součet pak bude: `F7A19D8AE1681C98C7B724A62AE6C805E1AC975F3B27CF15317941B963897270ED866C09A3C050EC2BE7A089D8F62456F80A029FB6F8345380C05F63FA3142F9`
+- výsledný kontrolní součet pak bude: `f61c69a259b702d564b2032e554984dec3b713ff7bdde17fcb727d403ea0d730816f46ad2bbc06a1914225d5dfba0396927dbf1b0698081814877b5486950a15`
 
 ## Zabezpečení informací předávaných při přesměrování klienta zpět na partnerské stránky
 
