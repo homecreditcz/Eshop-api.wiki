@@ -44,7 +44,9 @@ Zlatou střední cestou je řešení, kdy vlastní backend e-shopu využívá ja
    * Javascriptový widget pro řešení kalkulačky splátek je k dispozici [zde](https://github.com/homecreditcz/widget-calculator)
 
 ### 3. Home Creditem vystavená externí kalkulačka splátek
-Nejjednodušší cestou, kdy, kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek skrz jednoduchý link, není potřeba žádný vývoj
+> **Jde o jedinou variantu pro partnery spolupracující v režimu "Tipař"**
+
+Nejjednodušší cestou, kdy, kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek skrz jednoduchý link, není potřeba žádný vývoj. 
 
 Vzorová URI k přesměrování může vypadat např.
  - CZ: **https://kalkulacka.homecredit.cz?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
