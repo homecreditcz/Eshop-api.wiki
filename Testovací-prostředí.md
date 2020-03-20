@@ -28,7 +28,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/widget-calculator "Kalkulačka splátek - varianta javascriptový widget")
   > - CZ: `calculator_test_key`
-  > - SK: `calculator_test_key`
+  > - SK: `calculator_test_key_sk`
 
   > tajný klíč pro hashování [zpětné komunikace na e-shop](https://github.com/homecreditcz/oneclick-api/wiki/Zabezpe%C4%8Den%C3%AD-zp%C4%9Btn%C3%A9-komunikace-partnersk%C3%A9mu-e%E2%80%90shopu "Zabezpečení zpětné komunikace na e-shop"):
   > - CZ: `!;8ez62oe{*,_`
@@ -40,7 +40,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
   > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/widget-calculator "Kalkulačka splátek - varianta javascriptový widget") 
   > - CZ: `calculator_test_key`
-  > - SK: `calculator_test_key`
+  > - SK: `calculator_test_key_sk`
 
   > tajný klíč pro hashování [zpětné komunikace na e-shop](https://github.com/homecreditcz/oneclick-api/wiki/Zabezpe%C4%8Den%C3%AD-zp%C4%9Btn%C3%A9-komunikace-partnersk%C3%A9mu-e%E2%80%90shopu "Zabezpečení zpětné komunikace na e-shop"):
   > - CZ: `..dw2{&q!.30`
