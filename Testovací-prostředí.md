@@ -60,7 +60,7 @@ Výhodou tohoto řešení je např. možnost tvorby uživatelského rozhraní ka
 ### 2. Částečné řešení partnera s využitím javascriptovéhéo widgetu
 Zlatou střední cestou je řešení, kdy vlastní backend e-shopu využívá javascriptový widget od Home Creditu, který obstarává frontendovou část, výpočet vhodných nabídek a na základě výsledku připravuje podklady backendu e-shopu pro provolání endpointu na vytvoření žádosti o úvěr.
    * Javascriptový widget pro řešení kalkulačky splátek je k dispozici [zde](https://github.com/homecreditcz/widget-calculator)
-   * Testovací hodnoty jsou popsány v [návodu na instalaci widgetu](https://github.com/homecreditcz/widget-calculator/blob/master/install.md "Instalace javascriptového widgetu - kalkulačky splátek")
+   * Testovací hodnoty jsou popsány v [návodu na instalaci widgetu](https://github.com/homecreditcz/widget-calculator/blob/master/docs/install.md "Instalace javascriptového widgetu - kalkulačky splátek")
 
 ### 3. Home Creditem vystavená externí kalkulačka splátek
 > **Jde o jedinou variantu pro partnery spolupracující v režimu "Tipař"**
