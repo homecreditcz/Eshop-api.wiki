@@ -27,7 +27,7 @@ Produkční prostředí je dostupné na
 
 Vzorový GET request by tak mohl být směrován např. na
   * CZ: [https://api.homecredit.cz/*authentication/v1/partner*](https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner) 
-  * SK: [https://api.homecredit.sk/*authentication/v1/partner*](https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner))
+  * SK: [https://api.homecredit.sk/*authentication/v1/partner*](https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner)
 
 Zda je produkční prostředí funkční (a není na něm např. technická odstávka) lze zjistit pomocí [health check endpointu](https://csoneclicknewfuture.docs.apiary.io/#reference/health-check/api-health-check/api-health-chceck)
 * CZ: https://api.homecredit.cz/financing/v1/health
