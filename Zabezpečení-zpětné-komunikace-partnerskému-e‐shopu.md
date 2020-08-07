@@ -13,7 +13,7 @@ Obsah notifikací zasílaných partnerskému e-shopu je chráněn proti změně 
 > ***Tajný klíč*** pro produkční prostředí byste měli obdržet od zodpovědné osoby z HC na jedné z úvodních schůzek na téma integrace naší platební metody.
 
 ### Příklad 
-- podepsaná žádost číslo: `018884`
+- podepsaná žádost s objednávkou číslo: `018884`
 - tajný klíč: `n#z?9:;a%&(\*er2`  
 - řetězec pro zahashování bude následující: `018884:PROCESSING_SIGNED`
 - výsledný kontrolní součet pak bude: `f61c69a259b702d564b2032e554984dec3b713ff7bdde17fcb727d403ea0d730816f46ad2bbc06a1914225d5dfba0396927dbf1b0698081814877b5486950a15`
