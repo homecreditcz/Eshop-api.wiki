@@ -68,8 +68,8 @@ Zlatou střední cestou je řešení, kdy vlastní backend e-shopu využívá ja
 Nejjednodušší cestou, kdy, kromě zabezpečení přesměrování klienta na stránku pro kalkulaci splátek skrz jednoduchý link, není potřeba žádný vývoj
 
 Vzorová URI k přesměrování může vypadat např.
- - CZ: **https://kalkulacka.train.hciapp.net/?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**
- - SK: **https://kalkulacka-sk.train.hciapp.net/?productSetCode=COCHCONL&price=200000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**
+ - CZ: **https://kalkulacka.train.hccs.cz/?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**
+ - SK: **https://kalkulacka-sk.train.hccs.cz/?productSetCode=COCHCONL&price=200000&downPayment=0&apiKey=calculator_test_key&fixDownPayment=false**
 
    kde jednotlivé parametry znamenají:
 
