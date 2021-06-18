@@ -52,7 +52,7 @@ Nejjednodušší cestou, kdy, kromě zabezpečení přesměrování klienta na s
 
 Vzorová URI k přesměrování může vypadat např.
  - CZ: **https://kalkulacka.homecredit.cz?productSetCode=COCHCONL&price=1000000&downPayment=0&apiKey=buhGztsSbU2Evsx57tYn&fixDownPayment=false**
- - SK: **https://kalkulacka.homecredit.sk?productSetCode=COCHCONL&price=200000&downPayment=0&apiKey=9BngoYtHhzxwonUst01z&fixDownPayment=false**
+ - SK: **https://kalkulacka.homecredit.sk?productSetCode=COCHCONL&price=200000&downPayment=0&apiKey=QWburxYCnSewbQ2zM8Qj&fixDownPayment=false**
 
    kde jednotlivé parametry znamenají:
 
