@@ -10,7 +10,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 ## Prostředí
 
 - Testovací prostředí je dostupné na:
-  * CZ: https://apicz-test.homecredit.czt/verdun-train/ 
+  * CZ: https://apicz-test.homecredit.cz/verdun-train/ 
   * SK: https://apisk-test.homecredit.cz/verdun-train/
 - Vzorový GET request by tak mohl být směrován např. na:
   * CZ: https://apicz-test.homecredit.cz/verdun-train/authentication/v1/partner
