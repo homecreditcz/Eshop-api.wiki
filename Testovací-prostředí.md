@@ -11,14 +11,14 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
 - Testovací prostředí je dostupné na:
   * CZ: https://apicz-test.homecredit.cz/verdun-train/ 
-  * SK: https://apisk-test.homecredit.cz/verdun-train/
+  * SK: https://apisk-test.homecredit.sk/verdun-train/
 - Vzorový GET request by tak mohl být směrován např. na:
   * CZ: https://apicz-test.homecredit.cz/verdun-train/authentication/v1/partner
-  * SK: https://apisk-test.homecredit.cz/verdun-train/authentication/v1/partner
+  * SK: https://apisk-test.homecredit.sk/verdun-train/authentication/v1/partner
 
 - Zda je testovací prostředí funkční (a není na něm např. technická odstávka) lze zjistit pomocí health check endpointu (viz [TD](https://csoneclicknew.docs.apiary.io/#reference/health-check/api-health-check/api-health-chceck))
   * CZ: https://apicz-test.homecredit.cz/verdun-train/financing/v1/health
-  * SK: https://apisk-test.homecredit.cz/verdun-train/financing/v1/health
+  * SK: https://apisk-test.homecredit.sk/verdun-train/financing/v1/health
 
 ### Dostupné varianty entity konzumenta API na testovacím prostředí:
 
@@ -55,7 +55,7 @@ Vývojově nejnáročnější variantou je zcela vlastní řešení partnera pos
 Výhodou tohoto řešení je např. možnost tvorby uživatelského rozhraní kalkulačky zcela dle představ a UX požadavků partnera.
 > Pozn: Je třeba využívat variantu endpointů na train prostředí
 > * CZ: https://apicz-test.homecredit.cz/verdun-train/...
-> * SK: https://apisk-test.homecredit.cz/verdun-train/...
+> * SK: https://apisk-test.homecredit.sk/verdun-train/...
 
 ### 2. Částečné řešení partnera s využitím javascriptovéhéo widgetu
 Zlatou střední cestou je řešení, kdy vlastní backend e-shopu využívá javascriptový widget od Home Creditu, který obstarává frontendovou část, výpočet vhodných nabídek a na základě výsledku připravuje podklady backendu e-shopu pro provolání endpointu na vytvoření žádosti o úvěr.
