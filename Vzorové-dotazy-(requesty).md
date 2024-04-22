@@ -7,9 +7,9 @@ Následuje příklad provolání endpointu pro získání *access tokenu*, díky
 ### Request POST 
 
 * CZ
-  * https://apicz-test.homecredit.net/verdun-train/authentication/v1/partner 
+  * https://apicz-test.homecredit.cz/verdun-train/authentication/v1/partner
 * SK
-  * https://apisk-test.homecredit.net/verdun-train/authentication/v1/partner
+  * https://apisk-test.homecredit.cz/verdun-train/authentication/v1/partner
 
 ```http
 Header: Content-Type:application/json; charset=UTF-8
@@ -35,9 +35,9 @@ Body: { "username": "testovaciusername",  "password": "test" }
 ## Create application
 
 * CZ
-  * https://apicz-test.homecredit.net/verdun-train/financing/v1/applications 
+  * https://apicz-test.homecredit.cz/verdun-train/financing/v1/applications 
 * SK
-  * https://apisk-test.homecredit.net/verdun-train/financing/v1/applications
+  * https://apisk-test.homecredit.cz/verdun-train/financing/v1/applications
 
 ### Request POST
 
