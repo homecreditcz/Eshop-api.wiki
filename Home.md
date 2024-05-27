@@ -34,4 +34,8 @@
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+[Marketing] https://github.com/homecreditcz/Eshop-api/wiki/Marketingov%C3%A9-loga
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
 [FAQ](https://github.com/homecreditcz/oneclick-api/wiki/FAQ)
