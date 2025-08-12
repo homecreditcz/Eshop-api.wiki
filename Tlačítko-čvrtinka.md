@@ -1,9 +1,9 @@
-Přidání tlačítka pro 1 / 4 na detail produktu :
+# Přidání tlačítka pro 1 / 4 na detail produktu :
 1.	na stránky eshopu do detailu produktu se přidá nové tlačítko, které otevře kalkulačku (widget nebo API) a klient potvrdí výběr splátek. 
 2.	definici klientem zvolené produktové sady si eshop uloží a vloží jej jako preferovanou variantu do createApplication
 
 
-Návod pro vložení tlačítka:
+# Návod pro vložení tlačítka:
 
 1)	Na stránku eshopu, do místa kde chceme zobrazit HC kalkulačku, vložíme kód č.1
 2)	Kamkoli do stránek eshopu (klidně hned pod část č.1 nebo kamkoli kde jsou skripty) vložíme kód č.2
