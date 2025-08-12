@@ -45,6 +45,6 @@
     },
 
 •	Produkt je definován 3 parametry:
-o	preferredInstallment-výše splátky
-o	productCode-kód produktu
-o	productSetCode-kód produktové sady
+* preferredInstallment-výše splátky
+* productCode-kód produktu
+* productSetCode-kód produktové sady
