@@ -35,6 +35,7 @@
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
 [Marketing](https://github.com/homecreditcz/Eshop-api/wiki/Marketingov%C3%A9-loga)
+
 [Tlačítko čtvrtinka](https://github.com/homecreditcz/Eshop-api/wiki/)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
