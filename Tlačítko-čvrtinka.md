@@ -42,8 +42,8 @@
     },
     "productCode": "COCONL15",
     "productSetCode": "COCHCONL"
-    
-  },
+    },
+
 •	Produkt je definován 3 parametry:
 o	preferredInstallment-výše splátky
 o	productCode-kód produktu
