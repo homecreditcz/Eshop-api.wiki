@@ -1,8 +1,8 @@
 1. Při testování v prohlížeči vždy používejte anonymní okno a nové požadavky spouštějte přes CTRL+F5
 2. Widget kalkulačka – **existují samostatné verze pro CZ a SK, nelze je míchat**, dostupné jsou na https://github.com/homecreditcz/widget-calculator
 3. Nefunguje kalkulačka, zobrazuje se hláška "Něco se pokazilo":
-  * CZ: zkontrolujte minimální částku úvěru, prodejní cena minus akontace musí být větší než 1000 00 Kč. Maximální částka musí být menší než 100000 00 Kč. Hodnota korun je ve formátu MINOR UNITS, tedy včetně halířů bez desetinné čárky.
-  * SK: zkontrolujte minimální částku úvěru, prodejní cena minus akontace musí být větší než 40 00 €. Maximální částka musí být menší než 3300 00 €. Hodnota korun je ve formátu MINOR UNITS, tedy včetně centů bez desetinné čárky.
+  * CZ: zkontrolujte minimální částku úvěru, prodejní cena minus akontace musí být větší než 1000 00 Kč. Maximální částka musí být menší než 250 000 00 Kč. Hodnota korun je ve formátu MINOR UNITS, tedy včetně halířů bez desetinné čárky.
+  * SK: zkontrolujte minimální částku úvěru, prodejní cena minus akontace musí být větší než 40 00 €. Maximální částka musí být menší než 10 000 00 €. Hodnota korun je ve formátu MINOR UNITS, tedy včetně centů bez desetinné čárky.
   * zkontrolujte hodnoty Product Set: **_COCHCONL_**
   * CZ: hodnotu ApiKey: calculator_test_key a adresu https://apicz-test.homecredit.net/verdun-train/public/v1/calculator/
   * SK: hodnotu ApiKey: calculator_test_key_sk a adresu https://apisk-test.homecredit.net/verdun-train/public/v1/calculator/
